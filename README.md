@@ -57,9 +57,11 @@
 
 Claude Code와 [Node.js](https://nodejs.org)가 필요합니다.
 
-1. 이 화면 위쪽의 **Code → Download ZIP**을 눌러 내려받고 압축을 풉니다.
-2. 사용자 폴더의 `.claude\skills` 안에 `hwp-final-check` 폴더를 만듭니다. (Windows 예: `C:\Users\사용자이름\.claude\skills\hwp-final-check`)
-3. 압축을 푼 폴더에서 `SKILL.md`와 `scripts` 폴더를 그 안에 넣습니다.
+### [⬇ 최신 버전 내려받기 (ZIP)](https://github.com/sharon-snow/hwp-final-check/releases/latest/download/hwp-final-check.zip)
+
+1. 위 링크로 ZIP을 내려받아 압축을 풉니다.
+2. 나온 `hwp-final-check` 폴더를 사용자 폴더의 `.claude\skills` 안에 넣습니다. (Windows 예: `C:\Users\사용자이름\.claude\skills\hwp-final-check`)
+3. 폴더를 열었을 때 `SKILL.md`가 바로 보이면 맞게 넣은 것입니다.
 4. Claude Code에서 새 대화를 엽니다.
 
 Git이 설치되어 있다면 명령 한 줄로도 설치할 수 있습니다.
